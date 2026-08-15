@@ -1,8 +1,9 @@
 <h1 align="center">Hi 👋, I'm Madushan</h1>
 <h3 align="center">A passionate full-stack web developer from Sri Lanka</h3>
 
+<div style={background: "#fff"}>
 - 𖢻 I’m currently learning **THREE JS**
-
+</div>
 - 💬 Ask me about **WevDev, UI/UX and Digital Content Creation**
 
 - 📫 Reach me on WhatsApp or Telegram : **+94752999464 / +94778481105**
