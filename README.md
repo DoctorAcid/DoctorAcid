@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Madushan</h1>
 <h3 align="center">A passionate full-stack web developer from Sri Lanka</h3>
 
-- 𖢻 I’m currently learning **Blockchain Development**
-
-- 👨‍💻 My latest project is : https://gatahub.zone/
+- 𖢻 I’m currently learning **THREE JS**
 
 - 💬 Ask me about **WevDev, UI/UX and Digital Content Creation**
 
