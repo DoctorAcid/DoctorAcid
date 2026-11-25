@@ -4,9 +4,11 @@
 <div background="#fff">
 - 𖢻 I’m currently learning **THREE JS**
 </div>
-- 💬 Ask me about **WevDev, UI/UX and Digital Content Creation**
+- 💬 Ask me about **Next JS Developer, UI/UX Designer**
 
 - 📫 Reach me on WhatsApp or Telegram : **+94752999464 / +94778481105**
+
+- Portfolio: https://www.blackgiantstudio.com/
 
 - 📄 Know about my experiences [https://www.fiverr.com/anabayan](https://www.fiverr.com/anabayan) , [https://www.upwork.com/freelancers/~0141b99449f769937d?s=1110580755107926016](https://www.upwork.com/freelancers/~0141b99449f769937d?s=1110580755107926016)
 
