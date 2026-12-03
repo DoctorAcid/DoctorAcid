@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" alt="Madushan, UI/UX designer and frontend developer"></p>
+<p align="center"><img src="assets/hero.svg" alt="Madushan, Design Engineer"></p>
 
 ## The city I built this year
 
