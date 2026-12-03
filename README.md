@@ -1,21 +1,11 @@
-<p align="center"><img src="assets/hero.svg" alt="Madushan, Design Engineer"></p>
+<img src="assets/header.svg" width="100%" alt="Madushan, design engineer in Sri Lanka. I design interfaces and build them.">
 
-## The city I built this year
+<img src="assets/services.svg" width="100%" alt="Product design in Figma; frontend with Next.js, React and TypeScript; brand identity through packaging">
 
-<p align="center"><img src="assets/city.svg" alt="city"></p>
+<img src="assets/work.svg" width="100%" alt="SCADA/HMI design system, Docket, WebScope, portfolio">
 
-<p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
+<img src="assets/stack.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, GSAP, Framer Motion, Supabase, Prisma, Payload CMS">
 
-## Population
+### Have a project in mind?
 
-<p align="center"><img src="assets/stats.svg" alt="stats"></p>
-
-## Landmarks
-
-<p align="center"><img src="assets/projects.svg" alt="projects"></p>
-
-## Visit
-
-<p align="center"><img src="assets/social.svg" alt="social"></p>
-
-<p align="center"><a href="https://github.com/doctoracid">GitHub</a> · <a href="https://www.blackgiantstudio.com/">Website</a> · <a href="https://x.com/blackgiantHQ">X</a></p>
+[Portfolio](https://madushan.design) · [Studio](https://www.blackgiantstudio.com/) · [X](https://x.com/blackgiantHQ)
